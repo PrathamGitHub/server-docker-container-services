@@ -1,0 +1,47 @@
+# Ignore Python-related files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+*.egg-info/
+dist/
+build/
+var/
+backups/
+
+# Ignore Docker-related files
+*.log
+docker-compose.override.yml
+.env
+*.bak
+
+# Ignore Kubernetes-related files
+*.kubeconfig
+*.yaml~
+*.tmp
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore node_modules if using Node.js
+node_modules/
+
+# Ignore Terraform-related files
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignore other temporary files
+*.tmp
+*.bak
+*.old
+*.orig
